@@ -1,0 +1,250 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f2e9;
+    color: #333;
+}
+
+/* CABEÇALHO */
+
+header {
+    background: #315c43;
+    color: white;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo h1 {
+    font-size: 22px;
+    margin: 0;
+}
+
+.logo span {
+    font-size: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* BANNER */
+
+.banner {
+    min-height: 400px;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.35),
+        rgba(0, 0, 0, 0.35)
+    ), url("https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1400&q=80");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.banner2 {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.35),
+        rgba(0, 0, 0, 0.35)
+    ), url("https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1400&q=80");
+}
+
+.banner-text {
+    max-width: 700px;
+    padding: 20px;
+}
+
+.banner h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.banner p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* BOTÃO */
+
+.botao {
+    display: inline-block;
+    background: #d39b45;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+}
+
+.botao:hover {
+    background: #b98132;
+}
+
+/* SEÇÕES */
+
+.secao {
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.secao h2,
+.contato h2 {
+    color: #315c43;
+    margin-bottom: 20px;
+}
+
+.secao > p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+/* INFORMAÇÕES */
+
+.info {
+    display: flex;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.info div {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.info h3 {
+    color: #315c43;
+}
+
+/* CARDS */
+
+.cards {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    flex: 1;
+    max-width: 330px;
+    overflow: hidden; /* impede a imagem de sair do card */
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    border-radius: 6px;
+}
+
+.card h3 {
+    color: #315c43;
+    margin: 18px 0 10px;
+}
+
+.card p {
+    line-height: 1.5;
+}
+
+
+/* CONTATO */
+
+.contato {
+    text-align: center;
+    background: #e3e8dc;
+    padding: 45px 20px;
+}
+
+.contato p {
+    margin: 8px;
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #315c43;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 700px) {
+
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .banner {
+        min-height: 350px;
+    }
+
+    .banner h2 {
+        font-size: 28px;
+    }
+
+    .info,
+    .cards,
+    .galeria {
+        flex-direction: column;
+    }
+
+    .card {
+        max-width: 100%;
+    }
+
+    .galeria div {
+        min-height: 150px;
+    }
+}
